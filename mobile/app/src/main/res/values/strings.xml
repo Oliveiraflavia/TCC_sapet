@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Logar</string>
+    <string name="frase">Seja Bem Vindo!</string>
+    <string name="click">clique no botão para logar</string>
+    <string name="buttonIrParaUsuario">Logar</string>
+    <string name="entrar">Entrar</string>
+    <string name="agend">oiii</string>
+    <string name="user">Digite o seu e-mail</string>
+    <string name="senha">Digite a sua senha</string>
+    <string name="objetivo">O aplicativo SAPet tem como objetivo criar um ambiente onde você possa acompanhar os seus agendamentos realizados em nosso site da web.</string>
+    <string name="ini">Início</string>
+    <string name="age">Agendamentos</string>
+    <string name="sair">Sair</string>
+    <string name="ini2">Início</string>
+    <string name="age2">Agendamentos</string>
+    <string name="sair2">Sair</string>
+    <string name="home">HOME</string>
+    <string name="agendamentotext">Meus Agendamentos</string>
+    <string name="esqueciasenha">Esqueceu sua senha?</string>
+    <string name="text1">Insira seu e-mail para recuperar a senha</string>
+    <string name="email">Digite o seu E-mail</string>
+    <string name="codigo">Enviar e-mail</string>
+</resources>
